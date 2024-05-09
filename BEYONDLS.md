@@ -1,0 +1,6 @@
+Welcome to download and use this app. Hope you can share with your friends, we will continue to optimize the application and improve the user experience.
+This application is designed to test and enhance your observational skills. In the start interface, you will see a series of different numbers of images for you to choose from. You can choose the appropriate pattern to challenge based on your level of ability.
+Once you select a pattern, the application will start. After starting, you will see a set of images displayed on the screen and start the countdown. You need to make an effort to observe and remember the position of each image. These pictures may include patterns you have never seen before, so keep your focus and attention.
+After the countdown ends, the positions of two images will be randomly swapped. Your task is to find out if the position of one of the images has changed. This requires your observation to quickly identify the changing images. Once you successfully find the transformed image, you can continue the game and proceed to the next round of challenges.
+
+![Simulator Screenshot - iPhone 8 Plus - 2024-05-09 at 10 53 52](https://github.com/weqrewqre/BEYONDLS/assets/157354431/02d35613-7b89-485a-809a-4892b2008aeb)
